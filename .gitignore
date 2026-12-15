@@ -1,0 +1,15 @@
+# macOS / OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# Environment & editor files
+.env
+.env.local
+.vscode/
+.idea/

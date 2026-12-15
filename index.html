@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shresth Kumar (Fable) — Full-Stack & Software Developer building resilient systems, minimal interfaces, and interactive web experiences.">
+
+    <title>Shresth Kumar | Portfolio</title>
+
+    <link rel="stylesheet" href="./CSS/style.css?v=2026121501">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#home" class="Fable" aria-label="Fable — Shresth Kumar Home">Fable</a>
+
+        <nav aria-label="Main navigation">
+            <a href="#projects">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" aria-label="Interactive Hero">
+        <!-- Preserved kinetic typography background layer -->
+        <div class="typography-background" aria-hidden="true">
+            <div class="text-row row-1">
+                <span>FULL-STACK</span>
+                <span>SYSTEMS</span>
+                <span>SHRESTH KUMAR</span>
+                <span>ARCHITECTURE</span>
+                <span>FULL-STACK</span>
+                <span>SYSTEMS</span>
+                <span>SHRESTH KUMAR</span>
+            </div>
+            <div class="text-row row-2">
+                <span>SOFTWARE</span>
+                <span>INTERFACES</span>
+                <span>FABLE</span>
+                <span>RUNTIME</span>
+                <span>SOFTWARE</span>
+                <span>INTERFACES</span>
+                <span>FABLE</span>
+            </div>
+            <div class="text-row row-3">
+                <span>TYPESCRIPT</span>
+                <span>BACKEND</span>
+                <span>MINIMALISM</span>
+                <span>ENGINEERING</span>
+                <span>TYPESCRIPT</span>
+                <span>BACKEND</span>
+                <span>MINIMALISM</span>
+            </div>
+            <div class="text-row row-4">
+                <span>ALGORITHMS</span>
+                <span>WEB CANVAS</span>
+                <span>APIS</span>
+                <span>PRECISION</span>
+                <span>ALGORITHMS</span>
+                <span>WEB CANVAS</span>
+                <span>APIS</span>
+            </div>
+            <div class="text-row row-5">
+                <span>DESIGN SYSTEMS</span>
+                <span>PERFORMANCE</span>
+                <span>ISE</span>
+                <span>EXECUTION</span>
+                <span>DESIGN SYSTEMS</span>
+                <span>PERFORMANCE</span>
+                <span>ISE</span>
+            </div>
+            <div class="text-row row-6">
+                <span>BUILD</span>
+                <span>EXPERIMENT</span>
+                <span>ITERATE</span>
+                <span>SHIP</span>
+                <span>BUILD</span>
+                <span>EXPERIMENT</span>
+                <span>ITERATE</span>
+            </div>
+        </div>
+
+        <!-- Underlying #F5F5F5 editorial portfolio content -->
+        <div class="home-foreground">
+            <main class="home-content">
+                <div class="hero-meta">
+                    <span class="meta-index">HOME</span>
+                </div>
+
+                <div class="hero-swiss-grid">
+                    <div class="hero-primary">
+                        <h1>Shresth<br>Kumar</h1>
+
+                        <h2 class="title2">
+                            <span class="prefix">#-&gt;</span>
+                            <span id="typing-text">Full-Stack Developer</span><span class="typing-caret"
+                                aria-hidden="true">_</span>
+                        </h2>
+
+                        <p class="hero-statement">
+                            Building resilient software systems, clean backend architectures, and deliberate
+                            interfaces — experimenting where engineering rigor meets visual craft.
+                        </p>
+                    </div>
+
+                    <aside class="hero-rail" aria-label="Developer summary and actions">
+                        <div class="rail-specs">
+                            <div class="rail-item">
+                                <span class="rail-key">ROLE</span>
+                                <span class="rail-val">Full-Stack / Software Dev</span>
+                            </div>
+                            <div class="rail-item">
+                                <span class="rail-key">DISCIPLINE</span>
+                                <span class="rail-val">ISE &amp; Systems</span>
+                            </div>
+                            <div class="rail-item">
+                                <span class="rail-key">HANDLE</span>
+                                <span class="rail-val">Fable</span>
+                            </div>
+                        </div>
+
+                        <div class="home-cta">
+                            <button class="btn" type="button" data-scroll-target="#contact">
+                                Contact Me
+                            </button>
+
+                            <button class="btn2" type="button" data-scroll-target="#projects">
+                                Selected Work
+                            </button>
+
+                            <div class="social-links">
+                                <a class="Github" href="https://github.com/Fable98" target="_blank"
+                                    rel="noopener noreferrer" aria-label="GitHub">
+                                    <img src="./Assets/github.svg" alt="">
+                                </a>
+
+                                <a class="Linkdin" href="https://www.linkedin.com/in/shresth-kumar-006a57341/"
+                                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <img src="./Assets/linkedin.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+        </div>
+
+        <!-- Interactive #1D1D1D pixel overlay canvas -->
+        <canvas id="scratch-canvas" aria-hidden="true"></canvas>
+
+        <!-- Minimal adaptive HUD (uses mix-blend-mode: difference so it's readable on both dark & white) -->
+        <div class="scratch-hud" aria-live="polite">
+            <div class="scratch-prompt" id="scratch-prompt">
+                <span class="pixel-pulse" aria-hidden="true"></span>
+                <span class="prompt-desktop">SCRATCH DARK LAYER WITH CURSOR TO REVEAL</span>
+                <span class="prompt-touch">DRAG ACROSS SCREEN TO SCRATCH &amp; REVEAL</span>
+            </div>
+
+            <div class="scratch-controls">
+                <span class="scratch-progress" id="scratch-progress">00% REVEALED</span>
+                <button type="button" class="hud-btn" id="scratch-toggle-btn">REVEAL ALL</button>
+                <a href="#projects" class="hud-scroll" aria-label="Scroll to Selected Work">WORK ↓</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="editorial-section" aria-labelledby="projects-heading">
+        <div class="section-header" data-reveal>
+            <span class="section-index">01 / SELECTED WORK</span>
+            <h2 id="projects-heading">Projects</h2>
+            <p class="section-lead">
+                Systems, full-stack applications, and experimental interfaces engineered for clarity and speed.
+            </p>
+        </div>
+
+        <div class="projects-asymmetric">
+            <article class="project-entry project-wide" data-reveal>
+                <div class="project-top">
+                    <span class="project-num">01</span>
+                    <span class="project-year">2026</span>
+                </div>
+                <div class="project-body">
+                    <h3>PulseGrid — Distributed Task &amp; Telemetry Engine</h3>
+                    <p class="project-desc">
+                        High-throughput job queue and real-time node health monitor with WebSocket event streaming,
+                        deterministic retry scheduling, and an ultra-lightweight operational console.
+                    </p>
+                </div>
+                <div class="project-footer">
+                    <ul class="project-stack" aria-label="Technology stack">
+                        <li>TypeScript</li>
+                        <li>Node.js</li>
+                        <li>PostgreSQL</li>
+                        <li>Redis</li>
+                        <li>WebSockets</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">Architecture
+                            ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-entry project-offset" data-reveal>
+                <div class="project-top">
+                    <span class="project-num">02</span>
+                    <span class="project-year">2025</span>
+                </div>
+                <div class="project-body">
+                    <h3>Monolith Studio — Browser Code &amp; Canvas Sandbox</h3>
+                    <p class="project-desc">
+                        Zero-dependency interactive playground pairing live shader/canvas experiments with AST-based
+                        timeline scrubbing and instant state snapshots.
+                    </p>
+                </div>
+                <div class="project-footer">
+                    <ul class="project-stack" aria-label="Technology stack">
+                        <li>HTML5 Canvas</li>
+                        <li>JavaScript</li>
+                        <li>Web Workers</li>
+                        <li>CSS Grid</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="#home">Live Experience ↑</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-entry project-compact" data-reveal>
+                <div class="project-top">
+                    <span class="project-num">03</span>
+                    <span class="project-year">2025</span>
+                </div>
+                <div class="project-body">
+                    <h3>RelayAPI — Edge Rate Limiter &amp; Auth Gateway</h3>
+                    <p class="project-desc">
+                        Lightweight API gateway implementing token-bucket throttling, JWT rotation, and structured
+                        audit logging with sub-5ms proxy overhead.
+                    </p>
+                </div>
+                <div class="project-footer">
+                    <ul class="project-stack" aria-label="Technology stack">
+                        <li>Go</li>
+                        <li>Docker</li>
+                        <li>Redis</li>
+                        <li>REST</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-entry project-shifted" data-reveal>
+                <div class="project-top">
+                    <span class="project-num">04</span>
+                    <span class="project-year">2025</span>
+                </div>
+                <div class="project-body">
+                    <h3>Briefcase — Minimalist Issue &amp; Sprint Tracker</h3>
+                    <p class="project-desc">
+                        Keyboard-first project management workspace built with optimistic mutations, command-palette
+                        navigation, and markdown-native specs.
+                    </p>
+                </div>
+                <div class="project-footer">
+                    <ul class="project-stack" aria-label="Technology stack">
+                        <li>React</li>
+                        <li>Next.js</li>
+                        <li>Prisma</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer">Case Study ↗</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="about" class="editorial-section" aria-labelledby="about-heading">
+        <div class="about-grid">
+            <div class="about-left" data-reveal>
+                <span class="section-index">02 / ABOUT</span>
+                <h2 id="about-heading">Engineering with intent.</h2>
+                <div class="about-facts">
+                    <div class="fact-row">
+                        <span class="fact-key">DEGREE</span>
+                        <span class="fact-val">B.E. Information Science &amp; Engineering</span>
+                    </div>
+                    <div class="fact-row">
+                        <span class="fact-key">FOCUS</span>
+                        <span class="fact-val">Full-Stack Systems &amp; Interactive UI</span>
+                    </div>
+                    <div class="fact-row">
+                        <span class="fact-key">ALIAS</span>
+                        <span class="fact-val">Fable</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-right" data-reveal>
+                <p class="about-lead">
+                    I'm an ISE student and full-stack software developer focused on building fast,
+                    well-structured applications from database schema to final pixel.
+                </p>
+                <p class="about-copy">
+                    My work sits at the intersection of practical systems engineering and stark visual design.
+                    Whether designing low-latency APIs, modeling relational data, or writing custom Canvas
+                    interactions without heavy runtime bloat, I prefer direct, inspectable solutions over
+                    unnecessary abstraction.
+                </p>
+                <p class="about-copy">
+                    Outside coursework, I spend my time prototyping web tools, exploring developer infrastructure,
+                    and refining how motion and typography guide user curiosity.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="stack" class="editorial-section" aria-labelledby="stack-heading">
+        <div class="section-header" data-reveal>
+            <span class="section-index">03 / CAPABILITIES</span>
+            <h2 id="stack-heading">Tech Stack</h2>
+        </div>
+
+        <div class="stack-ledger" data-reveal>
+            <div class="stack-row is-active" tabindex="0" data-layer="frontend">
+                <div class="stack-col-index">
+                    <span class="stack-marker" aria-hidden="true">■</span>
+                    <span>01 / INTERFACE</span>
+                </div>
+                <div class="stack-col-items">
+                    <span>TypeScript</span>
+                    <span>JavaScript (ES2024)</span>
+                    <span>React / Next.js</span>
+                    <span>HTML5 Canvas</span>
+                    <span>CSS Architecture</span>
+                </div>
+                <div class="stack-col-note">
+                    60fps DOM &amp; Canvas motion, semantic markup, zero-bloat UI systems.
+                </div>
+            </div>
+
+            <div class="stack-row" tabindex="0" data-layer="backend">
+                <div class="stack-col-index">
+                    <span class="stack-marker" aria-hidden="true">■</span>
+                    <span>02 / BACKEND</span>
+                </div>
+                <div class="stack-col-items">
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>Python</span>
+                    <span>Go</span>
+                    <span>REST &amp; WebSockets</span>
+                </div>
+                <div class="stack-col-note">
+                    Clean service boundaries, predictable APIs, auth &amp; real-time streams.
+                </div>
+            </div>
+
+            <div class="stack-row" tabindex="0" data-layer="data">
+                <div class="stack-col-index">
+                    <span class="stack-marker" aria-hidden="true">■</span>
+                    <span>03 / DATA &amp; INFRA</span>
+                </div>
+                <div class="stack-col-items">
+                    <span>PostgreSQL</span>
+                    <span>MongoDB</span>
+                    <span>Redis</span>
+                    <span>Docker</span>
+                    <span>Linux / Git</span>
+                </div>
+                <div class="stack-col-note">
+                    Indexed schemas, caching layers, reproducible containerized deploys.
+                </div>
+            </div>
+
+            <div class="stack-row" tabindex="0" data-layer="core">
+                <div class="stack-col-index">
+                    <span class="stack-marker" aria-hidden="true">■</span>
+                    <span>04 / FOUNDATIONS</span>
+                </div>
+                <div class="stack-col-items">
+                    <span>C++</span>
+                    <span>Java</span>
+                    <span>Data Structures</span>
+                    <span>OS &amp; Networks</span>
+                    <span>System Design</span>
+                </div>
+                <div class="stack-col-note">
+                    Core CS fundamentals applied to memory, concurrency, and latency.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="editorial-section" aria-labelledby="contact-heading">
+        <div class="contact-layout" data-reveal>
+            <div class="contact-intro">
+                <span class="section-index">04 / CONTACT</span>
+                <h2 id="contact-heading">Let's build something deliberate.</h2>
+                <p class="contact-sub">
+                    Open to software engineering internships, full-stack roles, and interesting collaborations.
+                </p>
+            </div>
+
+            <div class="contact-channels">
+                <div class="channel-row">
+                    <span class="channel-label">EMAIL</span>
+                    <div class="channel-action">
+                        <a href="mailto:shresth.kumar@example.com" class="channel-link"
+                            id="email-link">shresth.kumar@example.com</a>
+                        <button type="button" class="copy-btn" id="copy-email-btn"
+                            data-copy="shresth.kumar@example.com">COPY</button>
+                    </div>
+                </div>
+
+                <div class="channel-row">
+                    <span class="channel-label">GITHUB</span>
+                    <a href="https://github.com/Fable98" target="_blank" rel="noopener noreferrer"
+                        class="channel-link Github">
+                        <span>github.com/Fable98</span>
+                        <img src="./Assets/github.svg" alt="" class="inline-icon">
+                    </a>
+                </div>
+
+                <div class="channel-row">
+                    <span class="channel-label">LINKEDIN</span>
+                    <a href="https://www.linkedin.com/in/shresth-kumar-006a57341/" target="_blank"
+                        rel="noopener noreferrer" class="channel-link Linkdin">
+                        <span>linkedin.com/in/shresth-kumar</span>
+                        <img src="./Assets/linkedin.svg" alt="" class="inline-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="site-footer">
+            <span>© <span id="footer-year">2026</span> SHRESTH KUMAR (FABLE)</span>
+            <span>MONOCHROME / PIXEL INTERACTION EDITION</span>
+            <a href="#home">BACK TO TOP ↑</a>
+        </footer>
+    </section>
+
+    <!-- Preserved dual-element custom cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-circle" aria-hidden="true"></div>
+
+    <script src="./JS/pixel-scratch.js?v=2026121501"></script>
+    <script src="./JS/script.js?v=2026121501"></script>
+</body>
+
+</html>
